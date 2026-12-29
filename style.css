@@ -330,7 +330,9 @@ body {
 
 /* Hero */
 .hero {
-  background: linear-gradient(135deg, var(--navy-dark), var(--navy));
+  background:
+    linear-gradient(135deg, rgba(5, 18, 48, 0.78), rgba(11, 37, 89, 0.68)),
+    url("assets/Hero_Banner.png") center 52% / cover no-repeat;
   color: var(--white);
   padding: 88px 0;
   text-align: center;
